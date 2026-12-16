@@ -1,93 +1,10 @@
 <!doctype html>
-<html lang="ko">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>오터도즐 개인정보처리방침 · 페블 플레이</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body><main>
-<header><a class="logo" href="./">페블 플레이</a><nav><a href="otterdozzle-privacy.html">개인정보처리방침</a> · <a href="#en">English</a></nav></header>
-<h1>오터도즐 개인정보처리방침</h1>
-<p class="meta">적용 대상: 오터도즐 OtterDozzle (Android) · 시행일: 2026년 12월 16일</p>
-
-<p>페블 플레이(이하 "회사")는 「개인정보 보호법」에 따라 이용자의 개인정보를 보호하고, 관련 고충을 원활하게 처리하기 위해 다음과 같이 개인정보처리방침을 둡니다.</p>
-
-<h2>1. 회사가 직접 처리하는 정보</h2>
-<p>회사는 이름·전화번호·이메일 등 이용자를 직접 알아볼 수 있는 정보를 받지 않으며, 회원 가입이나 로그인이 없습니다. 게임 진행 기록(깬 단계 등)은 이용자의 기기 안에만 저장됩니다.</p>
-<p>단계 시작 화면의 "한 번에 성공 N%"·"오늘 N명이 클리어" 표시를 위해, 인터넷에 연결되어 있을 때 아래 정보를 회사 서버(Google Firebase, 서울 리전)로 보냅니다.</p>
-<table>
-<tr><th>항목</th><th>내용</th><th>목적</th></tr>
-<tr><td>단계 결과</td><td>단계 번호(또는 일일 퍼즐 날짜), 클리어 여부, 목숨을 잃지 않고 깼는지 여부. 단계마다 처음 결과 한 번만 보냅니다.</td><td>단계별 성공 비율·오늘 클리어 수 집계</td></tr>
-<tr><td>설치 번호</td><td>앱을 처음 실행할 때 기기 안에서 만드는 무작위 번호입니다. 광고 ID·기기 고유번호·계정과 관계가 없고, 서버에는 이 번호를 바꿀 수 없게 변환한 값(해시)만 저장합니다.</td><td>같은 기기의 같은 단계 결과가 두 번 세어지지 않게 함</td></tr>
-<tr><td>IP 주소</td><td>접속할 때 자동으로 전달됩니다. 서버에는 IP 주소 원문을 저장하지 않고, 날짜별로 변환한 값(해시)과 그날 기록한 횟수만 저장합니다.</td><td>과도한 요청·부정 이용 방지</td></tr>
-</table>
-<p>앱이 서버에서 받는 것은 단계별 합계 숫자뿐이며, 다른 이용자의 정보는 받지 않습니다. 인터넷에 연결되어 있지 않으면 아무것도 보내지 않고, 보내지 못해도 게임 이용에는 영향이 없습니다.</p>
-
-<h2>2. 광고와 외부 서비스가 처리하는 정보</h2>
-<p>게임 안의 광고(단계를 몇 번 깬 뒤 나오는 전면 광고, 이용자가 힌트를 받으려고 선택해서 보는 보상형 광고)는 Google AdMob으로 제공됩니다. 이 과정에서 아래 정보가 Google에 의해 처리됩니다.</p>
-<table>
-<tr><th>서비스</th><th>처리하는 정보</th><th>목적</th></tr>
-<tr><td>Google AdMob</td><td>광고 ID(앱 세트 ID 포함), 기기 정보(모델·OS 버전 등), IP 주소(대략적인 위치 추정에 쓰일 수 있음), 광고 이용 기록(광고 표시·누름 등), 앱·광고 성능 진단 정보</td><td>광고 표시, 광고 성과 측정, 부정 이용 방지, (동의한 경우 또는 법이 허용하는 경우) 개인 맞춤 광고</td></tr>
-<tr><td>Android 백업 (Google)</td><td>게임 진행 기록</td><td>기기 변경·재설치 시 이어하기 (이용자가 기기에서 백업을 켠 경우)</td></tr>
-</table>
-<p>유럽경제지역(EEA)·영국·스위스 등 동의가 필요한 지역에서는 앱을 켤 때 Google 동의 관리 창(UMP)으로 개인 맞춤 광고와 광고 식별자 사용에 대한 동의를 묻습니다. 광고 ID는 기기 설정(대부분의 기기: 설정 › Google › 광고 또는 설정 › 개인정보 보호 › 광고)에서 재설정하거나 삭제할 수 있고, Google 광고 설정(<a href="https://myadcenter.google.com/" rel="noopener">myadcenter.google.com</a>)에서 맞춤 광고를 끌 수 있습니다.</p>
-<p>Google의 처리는 <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google 파트너 사이트·앱 데이터 사용 안내</a>를 따릅니다.</p>
-
-<h2>3. 처리의 위탁 및 국외 이전</h2>
-<p>회사 서버의 운영은 Google LLC(Google Cloud·Firebase)에 맡기며, 1항의 기록은 Google Cloud 서울 리전에 저장됩니다. 2항의 광고 처리는 Google LLC(미국)가 수행하며, 이용자가 게임을 실행해 광고를 불러오거나 볼 때 인터넷을 통해 전송됩니다. 이전되는 항목과 목적은 2항과 같고, 보유 기간은 Google의 정책에 따릅니다. 모든 전송은 암호화(HTTPS·TLS)됩니다.</p>
-
-<h2>4. 보유 기간과 파기</h2>
-<p>기기에 저장된 진행 기록과 설치 번호는 앱을 삭제하거나 앱 데이터를 지우면 즉시 삭제됩니다. 서버에 저장된 단계별 합계 숫자와 변환한 설치 번호(중복 집계 방지용)는 이 통계 기능을 운영하는 동안 보관하고, 게임 서비스를 종료하면 지체 없이 파기합니다. 서버에는 변환한 값만 있어 회사도 특정 이용자의 기록을 골라 찾을 수 없습니다.</p>
-
-<h2>5. 아동의 개인정보</h2>
-<p>이 게임은 만 14세 미만 아동을 대상으로 하지 않으며, 회사는 아동의 개인정보를 알면서 수집하지 않습니다. 보호자가 자녀의 정보 처리에 대해 문의하거나 삭제를 원하면 아래 연락처로 알려 주세요.</p>
-
-<h2>6. 이용자의 권리</h2>
-<p>이용자는 앱 데이터 삭제 또는 앱 삭제로 설치 번호와 기기 안의 기록을 지울 수 있고, 광고 ID 재설정·삭제로 광고 관련 처리를 제한할 수 있습니다. 그 밖의 열람·삭제·처리 정지 요청과 문의는 아래 책임자에게 연락해 주시면 지체 없이 답변드립니다.</p>
-
-<h2>7. 개인정보 보호책임자</h2>
-<p>담당: 페블 플레이 운영 담당 · 이메일: pebbleplay.games@gmail.com<br>
-개인정보 침해 신고·상담은 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr), 개인정보분쟁조정위원회(1833-6972, www.kopico.go.kr)에도 할 수 있습니다.</p>
-
-<h2>8. 변경</h2>
-<p>이 방침의 내용이 바뀌면 시행 7일 전부터(이용자에게 불리하거나 중요한 변경은 30일 전부터) 이 페이지에 바뀐 내용과 시행일을 공지합니다.</p>
-<p>변경 이력: 2026년 12월 4일 최초 시행 → 2026년 12월 16일 광고(Google AdMob)와 단계별 성공 비율 통계 반영</p>
-
-<hr>
-<h1 id="en">OtterDozzle Privacy Policy</h1>
-<p class="meta">Applies to: OtterDozzle (Android) · Effective: December 16, 2026</p>
-
-<h2>1. Information we process</h2>
-<p>We do not ask for your name, phone number, email or any other information that directly identifies you, and there is no sign-up or login. Your game progress (cleared stages) is stored only on your device.</p>
-<p>To show the "cleared on the first try N%" and "N players cleared today" messages at the start of a stage, the app sends the following to our server (Google Firebase, Seoul region) when you are online:</p>
-<ul>
-<li><b>Stage result:</b> the stage number (or the date of the daily puzzle), whether you cleared it, and whether you cleared it without losing a life. Only the first result for each stage is sent.</li>
-<li><b>Install number:</b> a random number created on your device when you first launch the app. It is not your advertising ID, a hardware ID or an account. Our server stores only a one-way hash of it, used to avoid counting the same result twice.</li>
-<li><b>IP address:</b> received automatically when the app connects. We do not store your IP address; we store only a daily one-way hash of it with a request count, to prevent abuse.</li>
-</ul>
-<p>The app only receives totals per stage from the server, never information about other players. Nothing is sent while you are offline, and the game works the same if sending fails.</p>
-
-<h2>2. Ads and third-party services</h2>
-<p>The game shows ads through Google AdMob: interstitial ads after you clear a few stages, and rewarded ads that you choose to watch to get a hint. Google processes your advertising ID (and app set ID), device information (such as model and OS version), IP address (which may be used to estimate general location), ad interactions (such as ad views and taps) and app/ad performance diagnostics, to show ads, measure ad performance, prevent fraud, and show personalised ads where you have consented or the law allows. If you turn on Android Backup, Google may also back up your game progress so you can continue after reinstalling or changing devices.</p>
-<p>Where the law requires consent (for example in the EEA, UK and Switzerland), the app asks for your consent to personalised ads and use of the advertising ID through Google's consent tool (UMP) when you launch it. You can reset or delete your advertising ID in your device settings (on most devices: Settings › Google › Ads, or Settings › Privacy › Ads) and manage ad personalisation at <a href="https://myadcenter.google.com/" rel="noopener">myadcenter.google.com</a>. Google's processing follows the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>.</p>
-
-<h2>3. Service providers and international transfers</h2>
-<p>Our server is run on Google Cloud/Firebase (Google LLC) in the Seoul region. Ad processing is carried out by Google LLC (United States) when the app loads or shows ads. All data is encrypted in transit (HTTPS/TLS).</p>
-
-<h2>4. Retention</h2>
-<p>Progress and the install number on your device are deleted when you uninstall the app or clear its data. Per-stage totals and hashed install numbers on our server are kept while this statistics feature is in operation and deleted without delay when the game service ends. Because the server holds only hashed values, we cannot single out any individual player's records.</p>
-
-<h2>5. Children</h2>
-<p>OtterDozzle is not directed to children under 13 (under 14 in the Republic of Korea), and we do not knowingly collect personal information from children. If you are a parent or guardian and have a question or deletion request, please contact us.</p>
-
-<h2>6. Your choices and rights</h2>
-<p>You can remove the install number and on-device data by clearing the app's data or uninstalling it, and limit ad-related processing by resetting or deleting your advertising ID. For other requests (access, deletion, objection) or questions, email us and we will respond without delay.</p>
-
-<h2>7. Changes</h2>
-<p>We will post changes on this page with the new effective date at least 7 days before they take effect (30 days for significant changes or changes unfavourable to you).</p>
-<p>History: first effective December 4, 2026 → December 16, 2026: added ads (Google AdMob) and stage clear-rate statistics.</p>
-<p>Contact: pebbleplay.games@gmail.com</p>
-
-<footer>© 2026 페블 플레이 (Pebble Play) · 문의 pebbleplay.games@gmail.com</footer>
-</main></body>
-</html>
+<html><head><meta charset="utf-8">
+<title>Pebble &amp; Co.</title>
+<link rel="canonical" href="https://pebblenco.com/otterdozzle-privacy.html">
+<meta http-equiv="refresh" content="0; url=https://pebblenco.com/otterdozzle-privacy.html">
+<meta name="robots" content="noindex">
+<script>location.replace("https://pebblenco.com/otterdozzle-privacy.html"+location.search+location.hash);</script>
+</head><body>
+<p>이 페이지는 <a href="https://pebblenco.com/otterdozzle-privacy.html">https://pebblenco.com/otterdozzle-privacy.html</a> 로 옮겨졌습니다. / This page has moved to <a href="https://pebblenco.com/otterdozzle-privacy.html">https://pebblenco.com/otterdozzle-privacy.html</a>.</p>
+</body></html>
